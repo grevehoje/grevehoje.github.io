@@ -1,40 +1,40 @@
 {
   "hasStrikes": false,
-  "lastUpdate": "2026-12-05T18:40:29.027Z",
+  "lastUpdate": "2026-12-06T00:35:47.730Z",
   "operators": [
     {
       "operator": "CP - Comboios de Portugal",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-05T18:40:28.976Z",
+      "lastChecked": "2026-12-06T00:35:47.654Z",
       "upcomingEvents": []
     },
     {
       "operator": "Metro de Lisboa",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-05T18:40:28.795Z",
+      "lastChecked": "2026-12-06T00:35:47.540Z",
       "upcomingEvents": []
     },
     {
       "operator": "Metro do Porto",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-05T18:40:29.027Z",
+      "lastChecked": "2026-12-06T00:35:47.730Z",
       "upcomingEvents": []
     },
     {
       "operator": "Carris",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-05T18:40:28.505Z",
+      "lastChecked": "2026-12-06T00:35:46.932Z",
       "upcomingEvents": []
     },
     {
       "operator": "Fertagus",
       "status": "yellow",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-05T18:40:28.536Z",
+      "lastChecked": "2026-12-06T00:35:47.186Z",
       "upcomingEvents": []
     }
   ]
