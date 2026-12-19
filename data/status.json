@@ -1,48 +1,40 @@
 {
-  "hasStrikes": true,
-  "lastUpdate": "2026-12-18T20:49:38.941Z",
+  "hasStrikes": false,
+  "lastUpdate": "2026-12-19T00:09:37.988Z",
   "operators": [
     {
       "operator": "CP - Comboios de Portugal",
-      "status": "red",
-      "message": "Greve em curso hoje",
-      "lastChecked": "2026-12-18T20:49:38.680Z",
-      "sourceUrl": "https://www.cp.pt/pt/detalhe-aviso/aviso-meteorologico-cascais-19-20-dezembro",
-      "upcomingEvents": [
-        {
-          "startDate": "2026-12-18T19:29:00Z",
-          "isConfirmed": true,
-          "description": "Linha de Cascais – Condições meteorológicas adversas",
-          "sourceUrl": "https://www.cp.pt/pt/detalhe-aviso/aviso-meteorologico-cascais-19-20-dezembro"
-        }
-      ]
+      "status": "yellow",
+      "message": "Circulação normal.",
+      "lastChecked": "2026-12-19T00:09:37.405Z",
+      "upcomingEvents": []
     },
     {
       "operator": "Metro de Lisboa",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-18T20:49:38.941Z",
+      "lastChecked": "2026-12-19T00:09:37.988Z",
       "upcomingEvents": []
     },
     {
       "operator": "Metro do Porto",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-18T20:49:38.746Z",
+      "lastChecked": "2026-12-19T00:09:37.462Z",
       "upcomingEvents": []
     },
     {
       "operator": "Carris",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-18T20:49:38.610Z",
+      "lastChecked": "2026-12-19T00:09:37.104Z",
       "upcomingEvents": []
     },
     {
       "operator": "Fertagus",
       "status": "yellow",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-18T20:49:38.619Z",
+      "lastChecked": "2026-12-19T00:09:37.588Z",
       "upcomingEvents": []
     }
   ]
