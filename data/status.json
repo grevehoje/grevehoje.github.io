@@ -1,41 +1,40 @@
 {
   "hasStrikes": false,
-  "lastUpdate": "2026-12-21T06:09:15.621Z",
+  "lastUpdate": "2026-12-21T15:26:16.721Z",
   "operators": [
     {
       "operator": "CP - Comboios de Portugal",
       "status": "yellow",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-21T06:09:15.522Z",
+      "lastChecked": "2026-12-21T15:26:16.502Z",
       "upcomingEvents": []
     },
     {
       "operator": "Metro de Lisboa",
-      "status": "yellow",
-      "message": "Perturbações: Linha Amarela: encerrada; Linha Azul: encerrada; Linha Verde: encerrada; Linha Vermelha: encerrada",
-      "lastChecked": "2026-12-21T06:09:15.621Z",
-      "sourceUrl": "https://www.metrolisboa.pt/informar/noticias/",
+      "status": "green",
+      "message": "Circulação normal.",
+      "lastChecked": "2026-12-21T15:26:16.721Z",
       "upcomingEvents": []
     },
     {
       "operator": "Metro do Porto",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-21T06:09:15.544Z",
+      "lastChecked": "2026-12-21T15:26:16.602Z",
       "upcomingEvents": []
     },
     {
       "operator": "Carris",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-21T06:09:15.208Z",
+      "lastChecked": "2026-12-21T15:26:16.194Z",
       "upcomingEvents": []
     },
     {
       "operator": "Fertagus",
       "status": "yellow",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-21T06:09:15.453Z",
+      "lastChecked": "2026-12-21T15:26:16.398Z",
       "upcomingEvents": []
     }
   ]
