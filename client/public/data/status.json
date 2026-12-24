@@ -1,40 +1,41 @@
 {
   "hasStrikes": false,
-  "lastUpdate": "2026-12-24T09:25:53.735Z",
+  "lastUpdate": "2026-12-24T16:46:32.035Z",
   "operators": [
     {
       "operator": "CP - Comboios de Portugal",
       "status": "yellow",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-24T09:25:52.815Z",
+      "lastChecked": "2026-12-24T16:44:16.057Z",
       "upcomingEvents": []
     },
     {
       "operator": "Metro de Lisboa",
-      "status": "green",
-      "message": "Circulação normal.",
-      "lastChecked": "2026-12-24T09:25:53.735Z",
+      "status": "yellow",
+      "message": "Perturbações: Linha Vermelha: por troços",
+      "lastChecked": "2026-12-24T16:44:16.762Z",
+      "sourceUrl": "https://www.metrolisboa.pt/informar/noticias/",
       "upcomingEvents": []
     },
     {
       "operator": "Metro do Porto",
-      "status": "green",
-      "message": "Circulação normal.",
-      "lastChecked": "2026-12-24T09:25:52.812Z",
+      "status": "yellow",
+      "message": "Não foi possível obter dados oficiais.",
+      "lastChecked": "2026-12-24T16:46:32.035Z",
       "upcomingEvents": []
     },
     {
       "operator": "Carris",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-24T09:25:52.860Z",
+      "lastChecked": "2026-12-24T16:44:16.130Z",
       "upcomingEvents": []
     },
     {
       "operator": "Fertagus",
       "status": "yellow",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-24T09:25:53.278Z",
+      "lastChecked": "2026-12-24T16:44:16.293Z",
       "upcomingEvents": []
     }
   ]
