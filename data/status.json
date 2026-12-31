@@ -1,12 +1,12 @@
 {
-  "hasStrikes": false,
-  "lastUpdate": "2026-12-30T23:56:12.454Z",
+  "hasStrikes": true,
+  "lastUpdate": "2026-12-31T05:42:26.571Z",
   "operators": [
     {
       "operator": "CP - Comboios de Portugal",
-      "status": "yellow",
-      "message": "Greve prevista - 31 de dezembro",
-      "lastChecked": "2026-12-30T23:56:12.081Z",
+      "status": "red",
+      "message": "Greve em curso hoje",
+      "lastChecked": "2026-12-31T05:42:26.331Z",
       "sourceUrl": "https://www.cp.pt/pt/detalhe-aviso/greve-17dezembro-1janeiro",
       "upcomingEvents": [
         {
@@ -20,29 +20,30 @@
     {
       "operator": "Metro de Lisboa",
       "status": "yellow",
-      "message": "Não foi possível obter dados oficiais.",
-      "lastChecked": "2026-12-30T23:56:11.537Z",
+      "message": "Perturbações: Linha Amarela: encerrada; Linha Azul: encerrada; Linha Verde: encerrada; Linha Vermelha: encerrada",
+      "lastChecked": "2026-12-31T05:42:26.479Z",
+      "sourceUrl": "https://www.metrolisboa.pt/informar/noticias/",
       "upcomingEvents": []
     },
     {
       "operator": "Metro do Porto",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-30T23:56:12.454Z",
+      "lastChecked": "2026-12-31T05:42:26.571Z",
       "upcomingEvents": []
     },
     {
       "operator": "Carris",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-30T23:56:11.736Z",
+      "lastChecked": "2026-12-31T05:42:26.245Z",
       "upcomingEvents": []
     },
     {
       "operator": "Fertagus",
       "status": "yellow",
       "message": "Circulação normal.",
-      "lastChecked": "2026-12-30T23:56:11.854Z",
+      "lastChecked": "2026-12-31T05:42:26.362Z",
       "upcomingEvents": []
     }
   ]
