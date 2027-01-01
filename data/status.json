@@ -1,12 +1,12 @@
 {
   "hasStrikes": false,
-  "lastUpdate": "2027-01-01T08:55:48.015Z",
+  "lastUpdate": "2027-01-01T17:11:19.616Z",
   "operators": [
     {
       "operator": "CP - Comboios de Portugal",
       "status": "yellow",
       "message": "Greve prevista - 31 de dezembro",
-      "lastChecked": "2027-01-01T08:55:47.497Z",
+      "lastChecked": "2027-01-01T17:11:18.902Z",
       "sourceUrl": "https://www.cp.pt/pt/detalhe-aviso/greve-17dezembro-1janeiro",
       "upcomingEvents": [
         {
@@ -21,28 +21,28 @@
       "operator": "Metro de Lisboa",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2027-01-01T08:55:48.015Z",
+      "lastChecked": "2027-01-01T17:11:19.616Z",
       "upcomingEvents": []
     },
     {
       "operator": "Metro do Porto",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2027-01-01T08:55:47.757Z",
+      "lastChecked": "2027-01-01T17:11:19.058Z",
       "upcomingEvents": []
     },
     {
       "operator": "Carris",
       "status": "green",
       "message": "Circulação normal.",
-      "lastChecked": "2027-01-01T08:55:47.440Z",
+      "lastChecked": "2027-01-01T17:11:18.727Z",
       "upcomingEvents": []
     },
     {
       "operator": "Fertagus",
       "status": "yellow",
       "message": "Greve prevista - 3 de junho",
-      "lastChecked": "2027-01-01T08:55:47.589Z",
+      "lastChecked": "2027-01-01T17:11:18.904Z",
       "sourceUrl": "https://www.fertagus.pt/Fertagus-pt/Viajar/Comunicados-e-Campanhas/Greve-Geral-3-de-junho",
       "upcomingEvents": [
         {
